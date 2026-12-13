@@ -1,8 +1,11 @@
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:EDE7FF,100:D8EEFF&amp;height=154&amp;section=header&amp;text=Backend Developer&amp;fontSize=48&amp;fontColor=30275B&amp;fontAlignY=41&amp;desc=Java%20and%20Spring%20Backend&amp;descAlignY=70&amp;descSize=16" alt="Handttoky · Java and Spring Backend"></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:EDE7FF,100:D8EEFF&amp;height=154&amp;section=header&amp;text=Chanyoung&amp;fontSize=48&amp;fontColor=30275B&amp;fontAlignY=41&amp;desc=Backend%20Developer&amp;descAlignY=70&amp;descSize=16" alt="Chanyoung · Backend Developer"></p>
 
-<p align="center">## 안녕하세요, 박찬영입니다
+## 안녕하세요, 박찬영입니다
 
-**배포한 서비스가 실제 환경에서 동작하는 것까지 확인합니다.**</p>
+**배포한 서비스가 실제 환경에서 동작하는 것까지 확인합니다.**
+
+- **SIMVEX** · GitHub Actions와 Docker Compose로 배포를 구성하고 서비스 동작을 확인했습니다. [배포 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f)
+- **스마트 도어락** · 모터 전압 강하에 대응해 전원을 분리하고 원격 잠금을 확인했습니다. [장치 코드](https://github.com/jnucpe20/raspi-public)
 
 ## Tech Stack
 
@@ -73,7 +76,7 @@
 > 서버에서 보낸 명령으로 잠금을 제어하는 3인 팀 시제품
 
 **담당** 배선과 전원 구성, Arduino 제어 코드, Raspberry Pi·서버 연동  
-`Arduino` `Raspberry Pi` `MQTT`
+`Arduino` `Raspberry Pi` 
 
 **직접 맡은 작업**
 
@@ -84,7 +87,7 @@
 
 ## Personal Projects
 
-- **서울 지도 비교** · 옛 서울 지도를 현재 지도에 겹쳐 비교하는 웹 서비스. 기준점과 이미지 비율을 이용한 위치 보정을 다뤘습니다. [공개 코드](https://github.com/Handttoky/seoul-map-compare) · [서비스 화면](https://github.com/Handttoky/seoul-map-compare/blob/main/images/screenshot.jpg)
+- **서울 지도 비교** · 옛 서울 지도를 현재 지도에 겹쳐 비교하는 웹 서비스. 기준점과 이미지 비율을 이용한 위치 보정을 다뤘습니다. [공개 코드](https://github.com/Handttoky/seoul-map-compare)
 - **AI Novel Relay** · Python TCP 소켓, PyQt6, Gemini API를 연결한 소설 이어쓰기 앱. [공개 코드](https://github.com/Handttoky/ai-novel-relay-socket)
 - **신용카드 사기 거래 탐지** · 컴퓨터보안 개인 과제. AI로 만든 초기 코드에서 모델과 파라미터를 직접 바꾸며 분류 성능을 비교했습니다.
 
