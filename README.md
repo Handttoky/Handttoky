@@ -1,16 +1,91 @@
-## Hi there 👋
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:EDE7FF,100:D8EEFF&amp;height=154&amp;section=header&amp;text=Handttoky&amp;fontSize=48&amp;fontColor=30275B&amp;fontAlignY=41&amp;desc=Java%20and%20Spring%20Backend&amp;descAlignY=70&amp;descSize=16" alt="Handttoky · Java and Spring Backend"></p>
 
-<!--
-**Handttoky/Handttoky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Java와 Spring을 공부하고 있습니다. 팀 프로젝트에서 서버 배포와 장치 연동을 맡아 실제 환경에서 동작을 확인했습니다.</p>
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Backend · 학습
+
+![Java](https://img.shields.io/badge/Java-A64229?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-306841?style=flat-square&logo=springboot&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-A03542?style=flat-square)
+
+- Spring Boot에서 웹 요청을 처리하고, MyBatis로 DB를 조회·저장하는 흐름을 학습했습니다.
+
+### Web & Database · 프로젝트
+
+![Node.js](https://img.shields.io/badge/Node.js-3A6640?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-343C48?style=flat-square&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-345D7D?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-385C7A?style=flat-square&logo=postgresql&logoColor=white)
+
+- **서울 지도 비교**는 Express와 MySQL을 사용하며, HTML·CSS·JavaScript 화면에 Google Maps API로 옛 지도를 겹쳐 표시합니다.
+- **SIMVEX** 팀은 API에 Express·PostgreSQL, 3D 뷰어에 React·TypeScript·Three.js를 사용했습니다.
+
+### Infrastructure & Collaboration · 프로젝트
+
+![Git](https://img.shields.io/badge/Git-B54730?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3C6094?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-28678D?style=flat-square&logo=docker&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-852F38?style=flat-square)
+
+- **SIMVEX**에서 Git으로 코드 변경을 관리했습니다. GitHub Actions에서 SSH로 Oracle Cloud 서버에 접속하고 Docker Compose로 컨테이너를 다시 빌드해 실행했습니다.
+
+### Data & Experiments · 개인 과제
+
+![Python](https://img.shields.io/badge/Python-315F88?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-44336C?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-9B5127?style=flat-square&logo=scikitlearn&logoColor=white)
+![Optuna](https://img.shields.io/badge/Optuna-4C5896?style=flat-square)
+
+- **신용카드 사기 탐지**에서 pandas·NumPy로 데이터를 처리하고, imbalanced-learn으로 샘플링한 실험과 scikit-learn·Optuna로 설정을 바꾼 실험을 비교했습니다.
+
+### Device & Network · 프로젝트
+
+![Arduino](https://img.shields.io/badge/Arduino-236C68?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-8C315B?style=flat-square&logo=raspberrypi&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-5C4B8C?style=flat-square&logo=mqtt&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-336959?style=flat-square)
+
+- **스마트 도어락**에서 서버의 MQTT 명령을 Raspberry Pi로 받고, 시리얼 통신으로 Arduino에 전달했습니다.
+- **AI Novel Relay**는 PyQt6 화면을 Python TCP 서버에 연결하고, Gemini API로 이야기를 생성합니다.
+
+## Main Projects
+
+### SIMVEX · 3D 부품 학습 서비스
+
+> 웹에서 3D 기계 부품을 살펴볼 수 있는 해커톤 팀 서비스
+
+**담당** 팀 일정 조율, Oracle Cloud 서버 구성과 배포  
+`GitHub Actions` `Docker Compose` `Oracle Cloud`
+
+**직접 맡은 작업**
+
+- Actions에서 SSH를 통해 서버 코드를 갱신하고 컨테이너를 다시 빌드·실행하는 배포 절차를 구성했습니다.
+- Actions 실행, 서버 코드 반영, 배포 환경의 서비스 동작을 각각 확인했습니다.
+
+[배포 설정 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f) · [팀 백엔드 저장소](https://github.com/HexabrewD/Simvex-Backend)
+
+### 스마트 도어락 · 원격 잠금 시제품
+
+> 서버에서 보낸 명령으로 잠금을 제어하는 3인 팀 시제품
+
+**담당** 배선과 전원 구성, Arduino 제어 코드, Raspberry Pi·서버 연동  
+`Arduino` `Raspberry Pi` `MQTT`
+
+**직접 맡은 작업**
+
+- 서버의 잠금 명령을 Raspberry Pi에서 받아 Arduino로 전달하고 서보모터가 동작하도록 연동했습니다.
+- 모터 구동 시 전압 강하에 대응해 Raspberry Pi와 모터 전원을 분리하고, 원격 명령으로 시제품이 잠기는 것을 확인했습니다.
+
+[팀 장치 코드](https://github.com/jnucpe20/raspi-public) · [팀 서버 코드](https://github.com/jnucpe20/server-public)
+
+## Personal Projects
+
+- **서울 지도 비교** · 옛 서울 지도를 현재 지도에 겹쳐 비교하는 웹 서비스. 기준점과 이미지 비율을 이용한 위치 보정을 다뤘습니다. [공개 코드](https://github.com/Handttoky/seoul-map-compare) · [서비스 화면](https://github.com/Handttoky/seoul-map-compare/blob/main/images/screenshot.jpg)
+- **AI Novel Relay** · Python TCP 소켓, PyQt6, Gemini API를 연결한 소설 이어쓰기 앱. [공개 코드](https://github.com/Handttoky/ai-novel-relay-socket)
+- **신용카드 사기 거래 탐지** · 컴퓨터보안 개인 과제. AI로 만든 초기 코드에서 모델과 파라미터를 직접 바꾸며 분류 성능을 비교했습니다.
+
+## Algorithm
+
+[![백준 풀이 기록](https://mazassumnida.wtf/api/mini/generate_badge?handle=dwfdon)](https://solved.ac/u/dwfdon)
