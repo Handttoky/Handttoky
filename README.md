@@ -5,7 +5,7 @@
 **배포한 서비스가 실제 환경에서 동작하는 것까지 확인합니다.**
 
 - **SIMVEX** · GitHub Actions와 Docker Compose로 배포를 구성하고 서비스 동작을 확인했습니다. [배포 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f)
-- **스마트 도어락** · 모터 전압 강하에 대응해 전원을 분리하고 원격 잠금을 확인했습니다. [장치 코드](https://github.com/jnucpe20/raspi-public)
+- **스마트 도어락** · 서버 코드를 Raspberry Pi와 연동하고, Raspberry Pi 설정과 Arduino 연결을 도왔습니다. [팀 장치 코드](https://github.com/jnucpe20/raspi-public)
 
 ## Tech Stack
 
@@ -52,7 +52,7 @@
 ![MQTT](https://img.shields.io/badge/MQTT-5C4B8C?style=flat-square&logo=mqtt&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-336959?style=flat-square)
 
-- **스마트 도어락**에서 서버의 MQTT 명령을 Raspberry Pi로 받고, 시리얼 통신으로 Arduino에 전달했습니다.
+- **스마트 도어락**에서 서버와 Raspberry Pi는 MQTT로, Raspberry Pi와 Arduino는 시리얼로 통신합니다.
 - **AI Novel Relay**는 PyQt6 화면을 Python TCP 서버에 연결하고, Gemini API로 이야기를 생성합니다.
 
 ## Main Projects
@@ -75,13 +75,12 @@
 
 > 서버에서 보낸 명령으로 잠금을 제어하는 3인 팀 시제품
 
-**담당** 배선과 전원 구성, Arduino 제어 코드, Raspberry Pi·서버 연동  
-`Arduino` `Raspberry Pi` 
+`Arduino` `Raspberry Pi` `MQTT`
 
-**직접 맡은 작업**
+**참여한 작업**
 
-- 서버의 잠금 명령을 Raspberry Pi에서 받아 Arduino로 전달하고 서보모터가 동작하도록 연동했습니다.
-- 모터 구동 시 전압 강하에 대응해 Raspberry Pi와 모터 전원을 분리하고, 원격 명령으로 시제품이 잠기는 것을 확인했습니다.
+- 팀의 서버 코드를 Raspberry Pi와 연동했습니다.
+- Raspberry Pi 실행 환경 설정과 Arduino 연결을 도왔습니다.
 
 [팀 장치 코드](https://github.com/jnucpe20/raspi-public) · [팀 서버 코드](https://github.com/jnucpe20/server-public)
 
