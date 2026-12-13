@@ -1,6 +1,8 @@
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:EDE7FF,100:D8EEFF&amp;height=154&amp;section=header&amp;text=Chanyoung&amp;fontSize=48&amp;fontColor=30275B&amp;fontAlignY=41&amp;desc=Java%20and%20Spring%20Backend&amp;descAlignY=70&amp;descSize=16" alt="Handttoky · Java and Spring Backend"></p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:EDE7FF,100:D8EEFF&amp;height=154&amp;section=header&amp;text=Backend Developer&amp;fontSize=48&amp;fontColor=30275B&amp;fontAlignY=41&amp;desc=Java%20and%20Spring%20Backend&amp;descAlignY=70&amp;descSize=16" alt="Handttoky · Java and Spring Backend"></p>
 
-<p align="center">Java와 Spring을 공부하고 있습니다. 팀 프로젝트에서 서버 배포와 장치 연동을 맡아 실제 환경에서 동작을 확인했습니다.</p>
+<p align="center">## 안녕하세요, 박찬영입니다
+
+**배포한 서비스가 실제 환경에서 동작하는 것까지 확인합니다.**</p>
 
 ## Tech Stack
 
