@@ -6,7 +6,7 @@
 
 - **SIMVEX** · GitHub Actions와 Docker Compose로 배포를 구성하고 서비스 동작을 확인했습니다. [배포 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f)
 - **PublicShield** · Gemini 분류 모듈을 데스크톱 검토 흐름에 연결했습니다. [프로젝트 설명](#publicshield)
-- **스마트 도어락** · 원격 잠금 시제품에서 팀 서버 코드를 Raspberry Pi와 연동했습니다. [팀 장치 코드](https://github.com/jnucpe20/raspi-public)
+- **스마트 도어락** · 하드웨어 회로를 설계하고 배선했으며, 팀 서버 코드를 Raspberry Pi와 연동했습니다. [팀 장치 코드](https://github.com/jnucpe20/raspi-public)
 
 ## Tech Stack
 
@@ -87,9 +87,10 @@
 
 `Arduino` `Raspberry Pi` `MQTT`
 
-**서버·장치 연동**
+**담당 작업**
 
-- 팀에서 전달받은 서버 코드를 Raspberry Pi와 연결했습니다.
+- 도어락 하드웨어 회로를 설계하고 부품 배선과 전원 구성을 맡았습니다.
+- 팀에서 전달받은 서버 코드를 Raspberry Pi와 연동했습니다.
 - Raspberry Pi 실행 환경 설정과 Arduino 연결 작업에 참여했습니다.
 
 [팀 장치 코드](https://github.com/jnucpe20/raspi-public) · [팀 서버 코드](https://github.com/jnucpe20/server-public)
