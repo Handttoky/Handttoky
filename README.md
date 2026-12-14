@@ -89,7 +89,8 @@
 - **서울 지도 비교** · 옛 서울 지도를 현재 지도에 겹쳐 비교하는 웹 서비스. 기준점과 이미지 비율을 이용한 위치 보정을 다뤘습니다. [공개 코드](https://github.com/Handttoky/seoul-map-compare)
 - **AI Novel Relay** · Python TCP 소켓, PyQt6, Gemini API를 연결한 소설 이어쓰기 앱. [공개 코드](https://github.com/Handttoky/ai-novel-relay-socket)
 - **신용카드 사기 거래 탐지** · 컴퓨터보안 개인 과제. AI로 만든 초기 코드에서 모델과 파라미터를 직접 바꾸며 분류 성능을 비교했습니다.
-
+- **GameMatch** · 취향·플랫폼·협동 여부에 맞춰 게임을 추천하고, 선택한 게임의 문서를 LangGraph와 Chroma로 검색해 답변에 출처를 표시하는 FastAPI 웹 서비스입니다. [코드와 실행 방법](https://github.com/Handttoky/gamematch-rag)
+- 
 ## Algorithm
 
 [![백준 풀이 기록](https://mazassumnida.wtf/api/mini/generate_badge?handle=dwfdon)](https://solved.ac/u/dwfdon)
