@@ -5,7 +5,8 @@
 **배포한 서비스가 실제 환경에서 동작하는 것까지 확인합니다.**
 
 - **SIMVEX** · GitHub Actions와 Docker Compose로 배포를 구성하고 서비스 동작을 확인했습니다. [배포 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f)
-- **스마트 도어락** · 서버 코드를 Raspberry Pi와 연동하고, Raspberry Pi 설정과 Arduino 연결을 도왔습니다. [팀 장치 코드](https://github.com/jnucpe20/raspi-public)
+- **PublicShield** · Gemini 분류 모듈을 데스크톱 검토 흐름에 연결했습니다. [프로젝트 설명](#publicshield)
+- **스마트 도어락** · 원격 잠금 시제품에서 팀 서버 코드를 Raspberry Pi와 연동했습니다. [팀 장치 코드](https://github.com/jnucpe20/raspi-public)
 
 ## Tech Stack
 
@@ -71,16 +72,25 @@
 
 [배포 설정 커밋](https://github.com/HexabrewD/Simvex-Backend/commit/eb69f747446b9e8b15e3e7eb1de9861c5ecde54f) · [팀 백엔드 저장소](https://github.com/HexabrewD/Simvex-Backend)
 
+### PublicShield
+
+> 공공 웹사이트에서 수집한 광고 의심 후보를 분류하고 검토하는 IronWall 팀 프로젝트
+
+`Python` `Gemini API`
+
+- Gemini 분류 모듈을 기존 수집 결과와 연결하고, 결과를 데스크톱 검토 흐름에 통합했습니다.
+- 외부 분류 응답의 형식과 기존 처리 흐름에 연결되는지 확인하는 테스트를 추가했습니다.
+
 ### 스마트 도어락 · 원격 잠금 시제품
 
 > 서버에서 보낸 명령으로 잠금을 제어하는 3인 팀 시제품
 
 `Arduino` `Raspberry Pi` `MQTT`
 
-**참여한 작업**
+**서버·장치 연동**
 
-- 팀의 서버 코드를 Raspberry Pi와 연동했습니다.
-- Raspberry Pi 실행 환경 설정과 Arduino 연결을 도왔습니다.
+- 팀에서 전달받은 서버 코드를 Raspberry Pi와 연결했습니다.
+- Raspberry Pi 실행 환경 설정과 Arduino 연결 작업에 참여했습니다.
 
 [팀 장치 코드](https://github.com/jnucpe20/raspi-public) · [팀 서버 코드](https://github.com/jnucpe20/server-public)
 
@@ -88,9 +98,10 @@
 
 - **서울 지도 비교** · 옛 서울 지도를 현재 지도에 겹쳐 비교하는 웹 서비스. 기준점과 이미지 비율을 이용한 위치 보정을 다뤘습니다. [공개 코드](https://github.com/Handttoky/seoul-map-compare)
 - **AI Novel Relay** · Python TCP 소켓, PyQt6, Gemini API를 연결한 소설 이어쓰기 앱. [공개 코드](https://github.com/Handttoky/ai-novel-relay-socket)
-- **신용카드 사기 거래 탐지** · 컴퓨터보안 개인 과제. AI로 만든 초기 코드에서 모델과 파라미터를 직접 바꾸며 분류 성능을 비교했습니다.
+- **신용카드 사기 거래 탐지** · 컴퓨터보안 개인 과제. Random Forest의 모델 설정과 판정 임계값에 따른 오탐·미탐 차이를 비교했습니다. [실험 코드와 결과](https://github.com/Handttoky/credit-card-fraud-detection)
 - **GameMatch** · 취향·플랫폼·협동 여부에 맞춰 게임을 추천하고, 선택한 게임의 문서를 LangGraph와 Chroma로 검색해 답변에 출처를 표시하는 FastAPI 웹 서비스입니다. [코드와 실행 방법](https://github.com/Handttoky/gamematch-rag)
-  
+- **Best 90s Pop Songs** · 1990~1999년 팝 음악을 연도별로 찾아 듣고 곡 소개를 볼 수 있는 웹사이트입니다. [공개 코드](https://github.com/Handttoky/Best-90s-pop-songs)
+
 ## Algorithm
 
 [![백준 풀이 기록](https://mazassumnida.wtf/api/mini/generate_badge?handle=dwfdon)](https://solved.ac/u/dwfdon)
